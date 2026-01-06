@@ -1,0 +1,8 @@
+# Build artifacts
+/build/
+
+# Other
+*.vscode/
+*.exe
+*.o
+*.out
